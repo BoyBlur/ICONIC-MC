@@ -1,0 +1,53 @@
+name: Crash report
+description: The game or server crashed
+title: "[Crash]: "
+labels: ["crash"]
+body:
+  - type: textarea
+    id: what-doing
+    attributes:
+      label: What were you doing when it crashed?
+      description: Placing a block, joining the world, opening a menu...?
+    validations:
+      required: true
+  - type: dropdown
+    id: repeatable
+    attributes:
+      label: Does it crash every time?
+      options:
+        - Every time
+        - Sometimes
+        - Only happened once
+    validations:
+      required: true
+  - type: textarea
+    id: crash-log
+    attributes:
+      label: Crash log
+      description: Paste the crash report here, or upload it to https://mclo.gs and paste the link. Crash reports are in the "crash-reports" folder of your instance.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: pack-version
+    attributes:
+      label: Modpack version
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - Singleplayer
+        - Multiplayer / server
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: ram
+    attributes:
+      label: How much RAM is allocated?
+      description: 6-8 GB is recommended for this pack.
+      placeholder: e.g. 8 GB

@@ -1,0 +1,22 @@
+name: Suggestion
+description: Suggest a mod, recipe change, or improvement
+title: "[Suggestion]: "
+labels: ["suggestion"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it make the pack better?
+    validations:
+      required: true
+  - type: input
+    id: mod-link
+    attributes:
+      label: Link to the mod (if suggesting one)
+      placeholder: https://www.curseforge.com/minecraft/mc-mods/...

@@ -1,0 +1,61 @@
+name: Bug report
+description: Something in the pack isn't working right
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug in as much detail as you can.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What were you doing right before it happened?
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: input
+    id: pack-version
+    attributes:
+      label: Modpack version
+      description: The ICONIC MC version you're playing (shown in the CurseForge app).
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - Singleplayer
+        - Multiplayer / server
+        - Both
+    validations:
+      required: true
+  - type: dropdown
+    id: added-mods
+    attributes:
+      label: Did you add or remove any mods yourself?
+      options:
+        - "No, the pack is exactly as downloaded"
+        - "Yes (list them below)"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots, added/removed mods, or anything else that might help.

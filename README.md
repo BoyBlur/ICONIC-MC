@@ -34,4 +34,4 @@ Found a bug or have a suggestion? Open an issue here on GitHub, or reach out thr
 
 ## Credits
 
-All credit goes to the individual mod authors — this pack wouldn't be possible without their work. ICONIC MC! is a modpack by **BoyBlur**.
+All credit goes to the individual mod authors — this pack wouldn't be possible without their work.
